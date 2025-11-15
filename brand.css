@@ -1,0 +1,339 @@
+/* Reset some default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.8;
+}
+
+/* Header */
+header {
+  background: navy;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+header nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+
+/* Features */
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px 20px;
+}
+
+.card {
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Hero Section with Gradient */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(to right, #63d0e9, #023846); /* gradient */
+  color: white;
+}
+
+.hero h2 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: white;
+  color: navy;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: navy;
+  color: white;
+  transform: scale(1.05); /* button grows */
+}
+
+/* Features with Hover Animation */
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 100px 30px;
+  gap: 20px;
+}
+
+.card {
+  background: #f4f4f4;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  width: 30%;
+  transition: 0.5s;
+  box-shadow: 0 4px 6px rgba(0,0,0,2);
+}
+
+.card:hover {
+  transform:translateY(-10px);  /* lift effect */
+  background: #e6f7ff;
+}
+/* List */
+ul {list-style-type: circle;
+   background: powderblue;
+   padding: 10px;
+    }
+ul li {margin: 4px;
+       background: rgba(172, 197, 235, 0.849);
+}
+
+/* Price */
+.pricing {
+  padding: 60px 20px;
+  background: #fafafa;
+  text-align: center;
+}
+
+.pricing-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.price-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+  box-shadow: 0 4px 6px rgba(17, 33, 177, 0.849);
+  transition: 0.3s;
+}
+
+.price-card:hover {
+  transform: scale(1.05);
+  background: #e6f7ff;
+}
+
+.price-card h {
+  margin-bottom: 30px;
+}
+.price-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+}
+.price-card li {
+  margin: 8px 0;
+}
+
+
+
+
+/* Gallery Section */
+.gallery {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fafafa;
+}
+
+.gallery h5 {
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: navy;
+}
+
+.gallery-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.gallery-item {
+  text-align: center;
+}
+
+.gallery-item img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%; 
+  /* circular images */
+  border: 4px solid navy;
+  transition: 0.3s;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.1); /* zoom effect */
+}
+
+.gallery-item p {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* Theme-selector */
+.theme-selector {
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 40px 20px;
+  justify-content: space-around;
+  gap: 15px;
+  background: #f9f9f9;
+  text-align: center;
+}
+.theme-selector h5 {
+  margin-bottom: 15px;
+}
+.theme-selector select {
+  padding: 10px 15px;
+  font-size: 16px;
+  border-radius: 15px;
+  border: 2px solid #333;
+  cursor: pointer;
+  outline: none;
+  transition: 0.3s;
+}
+.theme-selector select:hover {
+  border-color: #0f04a8;
+  background: #fff8f0;
+}
+
+
+/* About*/
+.wrapper {height: 30vh;display: grid;
+           place-items: center;padding-top: 80px;
+}
+.typing-demo {
+  width: 22ch;
+  animation: typing 3s steps(22), blink .6s step-end infinite;
+  white-space: nowrap;overflow: hidden;
+  border-right: 4px solid black;
+  /* force cursor color*/
+  font-family: monospace;
+  font-size: 2em;
+  animation-delay: 10s;
+}
+
+@keyframes typing {
+  from {width: 0}
+}
+
+@keyframes blink {50% {border-color: transparent}}
+body {text-align: center}
+
+.info {
+  position: absolutes;
+  bottom: 0;
+  padding: 20px;
+}
+
+.Text {font-family: Arial, sans-seriff;
+       font-size: 20px
+}
+
+
+
+
+/* contact */
+.contact {
+  padding: 60px 20px;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+.contact form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact input, 
+.contact textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.contact button {
+  padding: 12px;
+  background: rgb(6, 6, 231);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact button:hover {
+  background: rgb(7, 7, 138);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #091aacea;
+  color: white;
+}
+
+/* Responsiveness */
+
+@media (max-width: 450px) {
+  .features {
+    margin: 10px;
+    padding: 5px;
+  }
+  .card:nth-child(3) {
+    word-wrap: break-word;
+    white-space: normal;
+  }
+
+  header {
+    background-color: #63d0e9;
+    width: 100%;
+    margin: 0;
+    flex-wrap: wrap;
+  }
+
+  .gallery-container {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  .contact button {
+    background: #63d0e9;
+  }
+
+  footer {
+    background:#63d0e9;
+  }
+}
